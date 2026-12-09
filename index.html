@@ -22,3 +22,166 @@
 
 </body>
 </html>
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ゲーム一覧</title>
+  <style>
+    :root {
+      --bg-page: #f4f5f7;
+      --bg-card: #ffffff;
+      --border-card: #e5e7eb;
+      --border-btn: #2563eb;
+      --text-main: #111827;
+      --text-sub: #374151;
+      --accent: #2563eb;
+      --accent-hover: #eff6ff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      padding: 32px 16px;
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .game-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: 14px;
+      padding: 24px;
+      display: flex;
+      align-items: flex-start;
+      gap: 28px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
+
+    .game-thumb {
+      flex: 0 0 320px;
+      border-radius: 10px;
+      overflow: hidden;
+      background-color: #eef2f7;
+      aspect-ratio: 16 / 9;
+    }
+
+    .game-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .game-info {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .game-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+
+    .game-desc {
+      font-size: 0.96rem;
+      color: var(--text-sub);
+      margin-bottom: 10px;
+    }
+
+    .game-desc:last-of-type {
+      margin-bottom: 18px;
+    }
+
+    .play-btn {
+      display: inline-block;
+      padding: 8px 18px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--accent);
+      background-color: var(--bg-card);
+      border: 1.5px solid var(--border-btn);
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .play-btn:hover {
+      background-color: var(--accent-hover);
+    }
+
+    @media (max-width: 680px) {
+      .game-card {
+        flex-direction: column;
+        gap: 18px;
+        padding: 18px;
+      }
+
+      .game-thumb {
+        flex: none;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <article class="game-card">
+      <div class="game-thumb">
+        <img src="images/image2.png" alt="YouCanLookinLight" />
+      </div>
+      <div class="game-info">
+        <h2 class="game-title">YouCanLookinLight</h2>
+        <p class="game-desc">カリ分</p>
+        <a class="play-btn" href="https://x.gd/GA76g" target="_blank" rel="noopener noreferrer">&lt;今すぐ遊んでみる&gt;</a>
+      </div>
+    </article>
+
+    <article class="game-card">
+      <div class="game-thumb">
+        <img src="images/image3.png" alt="MemoryDungeon" />
+      </div>
+      <div class="game-info">
+        <h2 class="game-title">MemoryDungeon</h2>
+        <p class="game-desc">神経衰弱とターン制バトルを組み合わせたダンジョン攻略ゲーム。</p>
+        <p class="game-desc">カードのペアを揃えると攻撃や防御、回復などの行動が行えるが、カードを間違えると相手が行動してくる。</p>
+        <a class="play-btn" href="https://x.gd/xaGfQ" target="_blank" rel="noopener noreferrer">&lt;今すぐ遊んでみる&gt;</a>
+      </div>
+    </article>
+
+    <article class="game-card">
+      <div class="game-thumb">
+        <img src="images/image1.png" alt="Luminous Wake" />
+      </div>
+      <div class="game-info">
+        <h2 class="game-title">Luminous Wake</h2>
+        <p class="game-desc">Luminous Wakeは、迫りくる敵と戦いながら海域を攻略する2Dサバイバルアクションゲームだ！</p>
+        <p class="game-desc">3種類の船から選び、自身の船を強化して強力なボスに挑もう！全ての海域を制覇できるか？<br />PC・スマホ対応</p>
+        <a class="play-btn" href="https://x.gd/I2fk6" target="_blank" rel="noopener noreferrer">&lt;今すぐ遊んでみる&gt;</a>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
